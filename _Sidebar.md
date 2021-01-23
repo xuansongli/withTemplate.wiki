@@ -1,6 +1,6 @@
 ## Ratio
 
-[Home]
+[Home](https://github.com/xuansongli/withTemplate/wiki)
 
 ### Administration
 
